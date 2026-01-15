@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/blinky-escape/static/css/main.db5f1cd8.css",
+    "main.js": "/blinky-escape/static/js/main.98c910cc.js",
+    "static/js/453.546fe298.chunk.js": "/blinky-escape/static/js/453.546fe298.chunk.js",
+    "static/media/blinkyCaught.mp3": "/blinky-escape/static/media/blinkyCaught.5282c36850ffe01de3b9.mp3",
+    "static/media/collection.mp3": "/blinky-escape/static/media/collection.19331acc5a93f85d9348.mp3",
+    "index.html": "/blinky-escape/index.html",
+    "main.db5f1cd8.css.map": "/blinky-escape/static/css/main.db5f1cd8.css.map",
+    "main.98c910cc.js.map": "/blinky-escape/static/js/main.98c910cc.js.map",
+    "453.546fe298.chunk.js.map": "/blinky-escape/static/js/453.546fe298.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.db5f1cd8.css",
+    "static/js/main.98c910cc.js"
+  ]
+}
